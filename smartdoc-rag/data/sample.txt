@@ -1,0 +1,11 @@
+Spring Boot is a Java framework used to build web applications and REST APIs. It provides dependency injection, auto-configuration, and embedded servers. Developers use it to build production-ready applications quickly.
+
+React is a JavaScript library used for building user interfaces. It allows developers to create reusable components and manage application state efficiently. React is widely used in modern frontend development.
+
+JWT stands for JSON Web Token. It is commonly used for stateless authentication in web applications. After login, the server generates a token and the client sends that token with future requests.
+
+Vector databases store embeddings, which are numerical representations of text or other data. These embeddings help perform semantic search. Instead of exact keyword matching, semantic search finds information based on meaning and context.
+
+In a Retrieval-Augmented Generation system, documents are split into smaller chunks. Each chunk is converted into an embedding. When a user asks a question, the system compares the query embedding with document embeddings and retrieves the most relevant chunks.
+
+My name is Jayram Dhande.
